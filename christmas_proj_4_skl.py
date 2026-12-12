@@ -115,7 +115,7 @@ def workshopstats():
 def naughtyornice():
     name = input("enter your name...to find out whether...thou...art...naughty...or nice....yeah...")
 
-    hahasillyboingboing = random.choice = (["naughty", "nice"])
+    hahasillyboingboing = random.choice(["naughty", "nice"])
 
     if hahasillyboingboing == "nice":
         print(f"rejoice {name}! thou art on the NICE list. santa shall bring thee gifts! sigma!")
