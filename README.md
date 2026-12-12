@@ -1,4 +1,4 @@
-# Santa's dumbass stupid stupid workshop thing y
+# santa's workshop, made by an idot.
 A simple Python program designed to simulate a very basic toy production management system for Santa because its CHRISTMAS TIME MA DUUUUDEEEESSSSSS!!!!!!!!!!!
 
 ## Features
