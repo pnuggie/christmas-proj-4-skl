@@ -9,8 +9,8 @@ A simple Python program designed to simulate a very basic toy production managem
 - View workshop statistics, including total production progress. I was very proud of this.
 - Check whether you've been naughty or nice. 
 
-## What I Used
-- Python
+## What I used
+- Python (nah really thats mad bro aint no way)
 - Object-oriented programming (OOP)
 - Classes and objects
 - Functions and methods
@@ -18,14 +18,14 @@ A simple Python program designed to simulate a very basic toy production managem
 - Conditional statements
 - User input and validation
 
-## Why I Made This
-This project was created as a class exercise to practise object-oriented programming, particularly the use of classes, objects and methods.
+## Why does this exist?
+This project was created as a class exercise to practise object-oriented programming, particularly the use of classes, objects, and methods.
 
-It also gave me an opportunity to practise organising a program into smaller functions and working with collections of objects.
+It also gave me an opportunity to practise organising a program into smaller functions and working with collections of objects. Yippee!
 
 ## Limitations
-- Toy data is not saved between program runs.
+- Toy data is not saved between program runs. :(
 - The program operates entirely through the terminal.
-- Input validation is fairly basic.
+- Input validation is fairly basic. Lol.
 
 Enjoy being Santa. Give people your big present. They need it. *All* of it...
